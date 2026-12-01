@@ -96,6 +96,6 @@ L'interface utilise [egui](https://github.com/emilk/egui). Les images viennent d
 
 ## Licence
 
-[MIT](LICENSE) : tout le monde peut reprendre, modifier et améliorer Steam Jaquettes, tant que la mention de copyright est conservée.
+[GPL-3.0](LICENSE) : tout le monde peut reprendre, modifier et améliorer Steam Jaquettes, à condition de partager ses versions modifiées sous la même licence, avec leur code source.
 
 Steam Jaquettes n'est ni lié à Valve ni à SteamGridDB. Steam est une marque de Valve Corporation.
